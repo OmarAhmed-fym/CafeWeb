@@ -12,7 +12,7 @@ const input = z.object({
 });
 
 export const POST = route(async (req) => {
-  rateLimit(`register:${clientIp(req)}`, 20, 10 * 60_000);
+  rateLimit(`register:${clientIp(req)}`, 1000, 10 * 60_000);
   const { name, username, password } = input.parse(await req.json());
   // the role is fixed here, so nobody can register as staff
   const [user] = await db.insert(users)
