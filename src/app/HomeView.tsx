@@ -27,12 +27,6 @@ export default function Home() {
         <a href="/menu" className="mt-5 inline-block rounded-full bg-white px-6 py-3 font-bold text-amber-800">{t("Start your order", "ابدأ طلبك")}</a>
       </section>
 
-      <section className="grid grid-cols-3 gap-3 text-center">
-        {[["🛒", t("Add to cart", "أضف للسلة")], ["🧾", t("Check your bill", "راجع الفاتورة")], ["🔔", t("Track your order", "تابع طلبك")]].map(([icon, text]) => (
-          <div key={icon} className="card !p-3"><p className="text-3xl">{icon}</p><p className="text-sm font-semibold">{text}</p></div>
-        ))}
-      </section>
-
       <section>
         <h2 className="mb-3 text-xl font-bold">{t("Categories", "الأقسام")}</h2>
         <div className="grid grid-cols-3 gap-3">
